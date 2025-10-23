@@ -1,3 +1,38 @@
+/*BASE*/
+@font-face {
+  font-family: "lato regular" "sans-sherif";
+  src: url(../fonts/Lato/Lato-Regular.ttf);
+}
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
 
+body {
+  margin: 0;
+}
+
+/*abstracts*/
+/*components*/
+/*layout*/
+header .background-header {
+  background-color: #112E3E;
+  display: flex;
+  padding-bottom: 10px;
+  justify-content: center;
+  align-items: center;
+}
+header .background-header .container-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .background-header .container-header ul {
+  display: flex;
+  gap: 20px;
+  list-style-type: none;
+}
 
 /*# sourceMappingURL=style.css.map */

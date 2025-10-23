@@ -1,0 +1,21 @@
+@use '../abstracts/variables' as variable;
+header {
+    .background-header{
+        background-color:variable.$primary-color;
+        display: flex;
+        padding-bottom: 10px;
+        justify-content:center ;
+        align-items: center;
+            .container-header{
+                display: flex;
+                align-items: center;   
+                justify-content: space-between;      
+                ul {
+                    display: flex;
+                    gap: 20px;
+                    list-style-type: none;    
+            }          
+        }
+    
+    }
+}
