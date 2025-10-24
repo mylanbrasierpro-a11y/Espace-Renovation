@@ -3,8 +3,22 @@
 .btn-home--page a{
     background-color:variable.$primary-color;
     color: white;
-    padding: 8px 12px;
-    border-radius: 8px;
+    padding: 18px 28px;
+    border-radius: 5px;
     text-decoration: none;
     display: inline-block;
+}
+.btn-gallery a{
+    background-color:variable.$primary-color;
+    color: white;
+    padding: 18px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+}
+.btn-gallery{
+    text-align: center;
+}
+.btn-home--page{
+    text-align: center;
 }

@@ -1,0 +1,20 @@
+@use '../abstracts/variables' as variable;
+.background-footer{
+    background-color:variable.$primary-color;
+    .footer-container{
+        width: 90%;
+        font-size: 1.25rem;
+        color: white;
+        display: flex;
+        align-items: center;
+        .img-footer{
+            margin: 2rem;
+            .footer-intervention{
+               flex-wrap: wrap; 
+                .footer-contact{
+                    border-left: 1px solid white;
+                }
+            }
+        }
+    }
+}

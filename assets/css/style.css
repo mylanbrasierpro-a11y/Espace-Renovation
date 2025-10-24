@@ -10,8 +10,10 @@
   padding: 0 10px;
 }
 
+/*BASE*/
 body {
   margin: 0;
+  font-family: "lato regular";
 }
 
 /*abstracts*/
@@ -19,10 +21,27 @@ body {
 .btn-home--page a {
   background-color: #112E3E;
   color: white;
-  padding: 8px 12px;
-  border-radius: 8px;
+  padding: 18px 28px;
+  border-radius: 5px;
   text-decoration: none;
   display: inline-block;
+}
+
+.btn-gallery a {
+  background-color: #112E3E;
+  color: white;
+  padding: 18px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-gallery {
+  text-align: center;
+}
+
+.btn-home--page {
+  text-align: center;
 }
 
 .cards {
@@ -36,6 +55,26 @@ body {
 }
 
 /*layout*/
+.background-footer {
+  background-color: #112E3E;
+}
+.background-footer .footer-container {
+  width: 90%;
+  font-size: 1.25rem;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+.background-footer .footer-container .img-footer {
+  margin: 2rem;
+}
+.background-footer .footer-container .img-footer .footer-intervention {
+  flex-wrap: wrap;
+}
+.background-footer .footer-container .img-footer .footer-intervention .footer-contact {
+  border-left: 1px solid white;
+}
+
 header .background-header {
   background-color: #112E3E;
   display: flex;
@@ -80,6 +119,20 @@ header .background-header .container-header ul {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-evenly;
+}
+
+.title-gallery {
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.contact-gallery {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.title-contact {
+  text-align: center;
 }
 
 /*# sourceMappingURL=style.css.map */
