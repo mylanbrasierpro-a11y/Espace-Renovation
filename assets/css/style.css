@@ -1,6 +1,6 @@
 /*BASE*/
 @font-face {
-  font-family: "lato regular" "sans-sherif";
+  font-family: "lato regular";
   src: url(../fonts/Lato/Lato-Regular.ttf);
 }
 .container {
@@ -13,9 +13,27 @@
 /*BASE*/
 body {
   margin: 0;
-  font-family: "lato regular";
+  font-family: "lato regular", "sans-serif";
 }
 
+@media screen and (max-width: 576px) {
+  .nav-header ul {
+    display: flex;
+    flex-direction: column;
+  }
+  .home-cards {
+    display: flex;
+    flex-direction: column;
+    width: 300%;
+  }
+  .container-gallery {
+    display: flex;
+    flex-direction: column;
+  }
+  .contact-gallery {
+    flex-direction: column;
+  }
+}
 /*abstracts*/
 /*components*/
 .btn-home--page a {
@@ -91,10 +109,13 @@ header .background-header .container-header ul {
   display: flex;
   gap: 20px;
   list-style-type: none;
+  color: white;
+  font-size: 1.25rem;
 }
 
 .hero {
   background-image: url(../img/PHOTO-BUEAU.jpg);
+  object-fit: cover;
   padding: 14rem;
   margin: 0;
   display: flex;

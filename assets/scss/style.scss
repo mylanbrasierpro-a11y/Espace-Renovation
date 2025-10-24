@@ -2,6 +2,7 @@
 @use 'base/fonts';
 @use 'base/utils';
 @use 'base/base';
+@use 'base/responsive';
 
 /*abstracts*/
 @use 'abstracts/mixins';
@@ -17,4 +18,4 @@
 @use 'layout/hero';
 @use 'layout/home-page';
 @use 'layout/gallery';
-@use 'layout/contact'
+@use 'layout/contact';
