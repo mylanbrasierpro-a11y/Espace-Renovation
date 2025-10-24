@@ -1,0 +1,12 @@
+@use '../abstracts/variables' as variable;
+.home-description{
+    text-align: center;
+    color:variable.$primary-color;
+}
+
+.home-cards{
+    display: flex;
+    justify-content:space-around;
+    color:variable.$primary-color;
+}
+
